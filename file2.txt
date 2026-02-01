@@ -1,0 +1,2 @@
+This is file2.txt created on my-branch.
+This file is part of the graded exercise.
